@@ -1,0 +1,5 @@
+# Ryan's Tech Journal
+## Course Journal
+* [[SEC335-F19]]
+
+***
