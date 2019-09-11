@@ -1,0 +1,1 @@
+The P command is a very important command to remember and use! You can use this to specify poorts, so if you want to look for specific ones you can! Need to find TCP stuff? Use port 80? Http? 22! Need to scan a whole bunch of ports? You can put a - between two port numbers and they will scan everything in between!
